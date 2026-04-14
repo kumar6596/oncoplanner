@@ -1,0 +1,9 @@
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.9
+pydicom>=2.4.0
+SimpleITK>=2.3.0
+pyvista>=0.43.0
+trimesh>=4.0.0
+numpy>=1.26.0
+pygltflib>=1.16.0
